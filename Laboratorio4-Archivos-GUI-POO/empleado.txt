@@ -1,0 +1,7 @@
+1;juancarlos;20.0
+2;juancarlos;23.0
+3;juancarlos;23.0
+4;4;4.0
+5;juancarlos;34.0
+6;juancarlos;10.0
+7;juancarlos;50.0
